@@ -1,0 +1,88 @@
+# Guessing-Game
+Python 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> # exercises.py
+>>>
+>>> # 1. Evaluate an expression from user
+>>> expression = input('Enter an algebraic expression: ')
+Enter an algebraic expression: try:
+>>>     result = eval(expression)
+  File "<python-input-4>", line 1
+    result = eval(expression)
+IndentationError: unexpected indent
+>>>     print("Result:", result)
+  File "<python-input-5>", line 1
+    print("Result:", result)
+IndentationError: unexpected indent
+>>> except Exception as e:
+  File "<python-input-6>", line 1
+    except Exception as e:
+    ^^^^^^
+SyntaxError: invalid syntax
+>>>     print("Error evaluating the expression:", e)
+  File "<python-input-7>", line 1
+    print("Error evaluating the expression:", e)
+IndentationError: unexpected indent
+>>>
+>>> print("-" * 30)  # Separator
+------------------------------
+>>>
+>>> # 2. Write code to swap the values of variable a and b
+>>> a = 5
+>>> b = 10
+>>> print("Before swapping: a =", a, ", b =", b)
+Before swapping: a = 5 , b = 10
+>>>
+>>> # Method 1: Using a temporary variable
+>>> # temp = a
+>>> # a = b
+>>> # b = temp
+>>>
+>>> # Method 2: Using simultaneous assignment (more Pythonic)
+>>> a, b = b, a
+>>>
+>>> print("After swapping: a =", a, ", b =", b)
+After swapping: a = 10 , b = 5
+>>>
+>>> print("-" * 30)  # Separator
+------------------------------
+>>>
+>>> # 3. Understanding variable assignment and sequential execution
+>>> secret_num = 10
+>>> temp = secret_num + 8
+>>> temp = temp * 2
+>>> temp = temp / 4
+>>> answer = temp - secret_num / 2
+>>> print(f"For secret_num = {secret_num}, the answer is: {answer}")
+For secret_num = 10, the answer is: 4.0
+>>>
+>>> secret_num = 20
+>>> temp = secret_num + 8
+>>> temp = temp * 2
+>>> temp = temp / 4
+>>> answer = temp - secret_num / 2
+>>> print(f"For secret_num = {secret_num}, the answer is: {answer}")
+For secret_num = 20, the answer is: 4.0
+>>>
+>>> secret_num = 5
+>>> temp = secret_num + 8
+>>> temp = temp * 2
+>>> temp = temp / 4
+>>> answer = temp - secret_num / 2
+>>> print(f"For secret_num = {secret_num}, the answer is: {answer}")
+For secret_num = 5, the answer is: 4.0
+>>>
+>>> print("\n# Explanation for exercise 3:")
+
+# Explanation for exercise 3:
+>>> print("# The code works even when you change 'secret_num' because the calculations")
+# The code works even when you change 'secret_num' because the calculations
+>>> print("# are performed sequentially. Each time you assign a new value to 'secret_num',")
+# are performed sequentially. Each time you assign a new value to 'secret_num',
+>>> print("# the subsequent lines of code use that new value for their calculations.")
+# the subsequent lines of code use that new value for their calculations.
+>>> print("# The variables are not dynamically linked; changing one value doesn't")
+# The variables are not dynamically linked; changing one value doesn't
+>>> print("# automatically update the results of previous calculations.")
+# automatically update the results of previous calculations.
+>>>
